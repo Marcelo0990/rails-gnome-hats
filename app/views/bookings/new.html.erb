@@ -1,20 +1,13 @@
-<span class="border border-primary">
-<div class ="container">
-  <div class="card-product">
-    <h1>When do you want to rent this hat?</h1>
-    <div class="container py-5">
-      <div class="row">
-        <div class="col-12 col-md-6 offset-lg-3">
-          <div class="rounded p-3 shadow">
-            <%= simple_form_for [@hat, @booking] do |f| %>
-            <%= f.input :start_date%>
-            <%= f.input :end_date %>
-            <%= f.submit "Rent Hat", class: "btn btn-dark"%>
-          <% end %>
-          </div>
-        </div>
+<div class="container py-4">
+  <div class="row">
+    <div class="col-md d-flex justify-content-center align-items-center">
+      <div class="text-center py-4">
+        <img class="img-fluid w-70" src="<%= asset_path(@hat.image_url) %>">
       </div>
+    </div>
+    <div class="col-md rounded py-4">
+      <h3>When do you want to rent this hat?</h3>
+        <%= render "form" %>
     </div>
   </div>
 </div>
-</span>
